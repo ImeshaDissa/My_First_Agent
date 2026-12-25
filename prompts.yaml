@@ -319,3 +319,8 @@
   "report": |-
     Here is the final answer from your managed agent '{{name}}':
     {{final_answer}}
+final_answer:
+  pre_messages: |-
+    Based on the above, please provide an answer to the following user request:
+  post_messages: |-
+    Now provide your final answer clearly and concisely.
