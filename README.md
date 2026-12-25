@@ -30,12 +30,10 @@ An agent built with Qwen2.5-72B that can use tools to answer  questions, not jus
 - Gradio
 - Hugging Face Spaces
 
-<img width="1192" height="563" alt="image" src="https://github.com/user-attachments/assets/ff859eb1-e2cb-4126-866b-f2e953aca5fc" />
+<img width="1293" height="932" alt="Screenshot 2026-12-25 154235" src="https://github.com/user-attachments/assets/353ae752-95de-4019-82c9-40dd562498a4" />
 
+<img width="1186" height="715" alt="Screenshot 2026-12-25 161242" src="https://github.com/user-attachments/assets/d8923947-a6a1-4002-bd3e-9aa89bd2da42" />
 
-<img width="1186" height="715" alt="Screenshot 2026-12-25 161242" src="https://github.com/user-attachments/assets/58d47d64-6e59-4a81-8faf-e4208aee0c4a" />
-
-
-<img width="1130" height="690" alt="Screenshot 2026-12-25 161407" src="https://github.com/user-attachments/assets/020b1cfc-bb57-4fce-971c-87dc5fb53136" />
-<img width="1091" height="660" alt="Screenshot 2026-12-25 161415" src="https://github.com/user-attachments/assets/b53d6519-94d8-4a5a-adca-21544e85e374" />
+<img width="1130" height="690" alt="Screenshot 2026-12-25 161407" src="https://github.com/user-attachments/assets/30b622c9-d3aa-4505-a2e1-4e59bc5d0215" />
+<img width="1091" height="660" alt="Screenshot 2026-12-25 161415" src="https://github.com/user-attachments/assets/17a585b4-9422-41dc-8ca2-bbff3f8b1126" />
 
